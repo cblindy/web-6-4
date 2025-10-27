@@ -1,0 +1,120 @@
+* {
+	box-sizing: border-box;
+}
+
+body {
+	font-family: Arial, sans-serif;
+	margin: 0;
+	color: #222;
+	background: #f7f7f9;
+}
+
+.container {
+	max-width: 960px;
+	margin: 0 auto;
+	padding: 1.5rem;
+}
+
+.site-header {
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	background: #222;
+	color: #fff;
+	padding: 1rem 1.5rem;
+}
+
+.brand a {
+	color: #fff;
+	text-decoration: none;
+}
+
+.menu a {
+	color: #fff;
+	text-decoration: none;
+	margin-left: 1rem;
+}
+
+.menu a:hover {
+	text-decoration: underline;
+}
+
+.site-footer {
+	background: #eee;
+	color: #333;
+	padding: 1rem 1.5rem;
+	margin-top: 2rem;
+}
+
+.posts {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+	gap: 1rem;
+}
+
+.post-card {
+	background: #fff;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	padding: 1rem;
+}
+
+.post-card h3 {
+	margin: 0 0 .5rem;
+}
+
+.meta {
+	color: #666;
+	font-size: .9rem;
+	margin-bottom: .5rem;
+}
+
+.btn {
+	display: inline-block;
+	padding: .5rem .75rem;
+	border: 1px solid #333;
+	border-radius: 6px;
+	text-decoration: none;
+	color: #333;
+}
+
+.btn:hover {
+	background: #f0f0f0;
+}
+
+.post-detail {
+	background: #fff;
+	border: 1px solid #e5e7eb;
+	border-radius: 8px;
+	padding: 1rem;
+}
+
+.related ul {
+	padding-left: 1.2rem;
+}
+
+.pagination {
+	display: flex;
+	align-items: center;
+	gap: .75rem;
+	margin-top: 1rem;
+}
+
+.page-link {
+	padding: 8px 12px;
+	border: 1px solid #ddd;
+	border-radius: 4px;
+	text-decoration: none;
+	color: #333;
+}
+
+.page-link:hover {
+	background-color: #f0f0f0;
+}
+
+.current-page {
+	padding: 8px 12px;
+	background-color: #3498db;
+	color: #fff;
+	border-radius: 4px;
+}

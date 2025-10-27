@@ -1,0 +1,18 @@
+{% extends "main/base.html" %}
+{% block title %}Статистика{% endblock %}
+{% block content %}
+	<h2>Статистика</h2>
+	<p>Всего студентов: {{ total_students }}</p>
+	<p>Средний возраст: {{ avg_age|floatformat:1 }}</p>
+	<p>Максимальный возраст: {{ max_age }}</p>
+	<p>Минимальный возраст: {{ min_age }}</p>
+
+	<h3>Популярные курсы</h3>
+	<ul>
+		{% for c in popular_courses %}
+			<li>{{ c.title }} — {{ c.num_students }} студентов</li>
+		{% empty %}
+			<li>Нет курсов</li>
+		{% endfor %}
+	</ul>
+{% endblock %}

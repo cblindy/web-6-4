@@ -1,0 +1,12 @@
+{% extends "main/base.html" %}
+{% block title %}Студенты курса{% endblock %}
+{% block content %}
+	<h2>Студенты курса: {{ course.title }}</h2>
+	<ul>
+		{% for s in students %}
+			<li>{{ s.name }} ({{ s.email }})</li>
+		{% empty %}
+			<li>Пока никто не записан.</li>
+		{% endfor %}
+	</ul>
+{% endblock %}

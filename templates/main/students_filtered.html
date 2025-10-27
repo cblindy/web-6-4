@@ -1,0 +1,12 @@
+{% extends "main/base.html" %}
+{% block title %}Фильтр студентов{% endblock %}
+{% block content %}
+	<h2>Студенты старше 20 лет</h2>
+	<ul>
+		{% for s in students %}
+			<li>{{ s.name }} ({{ s.age }})</li>
+		{% empty %}
+			<li>Нет студентов</li>
+		{% endfor %}
+	</ul>
+{% endblock %}
